@@ -1,5 +1,5 @@
 You will need to copy <br/>
-  core.bit <br/>
+  core3.bit <br/>
   core.cfg<br/>
   core.nxi<br/>
   system.rom<br/>
