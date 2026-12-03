@@ -1,10 +1,10 @@
-You will need to copy 
-  core.bit
-  core.cfg
-  core.nxi
-  system.rom
-  char.rom
-  mxbasic.rom
-to
-  c:/machines/aquarius/
-And then add the core <- Other guides are available
+You will need to copy <br/>
+  core.bit <br/>
+  core.cfg<br/>
+  core.nxi<br/>
+  system.rom<br/>
+  char.rom<br/>
+  mxbasic.rom<br/>
+to<br/>
+  c:/machines/aquarius/<br/>
+And then add the core <- Other guides are available<br/>
