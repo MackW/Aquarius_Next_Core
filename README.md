@@ -5,6 +5,6 @@ You will need to copy <br/>
   system.rom<br/>
   char.rom<br/>
   mxbasic.rom<br/>
-to<br/>
+from within the build folder of the zip file to<br/>
   c:/machines/aquarius/<br/>
 And then add the core <- Other guides are available<br/>
